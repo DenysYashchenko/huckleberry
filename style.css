@@ -1,3 +1,15 @@
+:root {
+  --color-primary: hsl(160deg, 100%, 30%);
+  --color-secondary: hsl(45deg, 100%, 50%);
+  --color-secondary-dark: hsl(45deg, 100%, 40%);
+  --color-black: hsl(0deg, 0%, 0%);
+  --color-gray-900: hsl(0deg, 0%, 10%);
+  --color-gray-700: hsl(0deg, 0%, 30%);
+  --color-gray-500: hsl(0deg, 0%, 40%);
+  --color-gray-300: hsl(0deg, 0%, 60%);
+  --color-white: hsl(0deg, 0%, 100%);
+}
+
 * {
   box-sizing: border-box;
   font-family: 'Lato', sans-serif;
@@ -10,3 +22,45 @@ body {
 }
 
 /* Add styles here! */
+
+p {
+  font-size: 20px;
+  line-height: 150%;
+}
+
+.intro-chunk {
+  padding: 96px 24px 64px;
+}
+
+.intro-chunk p {
+  max-width: 416px;
+}
+
+.intro-chunk p strong {
+  color: var(--color-primary);
+}
+
+.max-width-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+main {
+  padding: 72px 0;
+  background-color: var(--color-gray-500);
+  border-top: 8px solid var(--color-gray-300);
+}
+
+.card {
+  background-color: var(--color-white);
+  padding: 8px 24px 24px;
+  border-bottom: 8px solid var(--color-gray-300);
+}
+
+.indented-heading {
+  background-color: var(--color-secondary);
+  border-bottom: 8px solid var(--color-secondary-dark);
+  padding: 16px 32px;
+  display: inline-block;
+  margin-left: -32px;
+}
