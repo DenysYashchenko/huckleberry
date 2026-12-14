@@ -26,6 +26,12 @@ body {
 p {
   font-size: 20px;
   line-height: 150%;
+  margin: 0;
+  margin-bottom: 1rem;
+}
+
+p:last-child {
+  margin-bottom: 0;
 }
 
 .intro-chunk {
@@ -62,5 +68,5 @@ main {
   border-bottom: 8px solid var(--color-secondary-dark);
   padding: 16px 32px;
   display: inline-block;
-  margin-left: -32px;
+  margin: 0 0 1.5rem -32px;
 }
